@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery – Evergreen Academy</title>
+  <meta name="description" content="Explore the vibrant campus life at Evergreen Academy through our photo gallery of events, sports, labs, and celebrations." />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    .filter-bar { display:flex; gap:12px; flex-wrap:wrap; margin:40px 0 0; }
+    .filter-btn { padding:10px 24px; border-radius:50px; border:2px solid rgba(10,22,40,0.15); background:transparent; font-family:'Inter',sans-serif; font-size:0.85rem; font-weight:600; cursor:pointer; transition:var(--trans); color:var(--navy); }
+    .filter-btn.active, .filter-btn:hover { background:var(--navy); color:var(--white); border-color:var(--navy); }
+    .gallery-placeholder { height:220px; border-radius:12px; display:grid; place-items:center; font-size:4rem; }
+    .gallery-placeholder.p1 { background:linear-gradient(135deg,#1e3a5f,#3a8ef6); }
+    .gallery-placeholder.p2 { background:linear-gradient(135deg,#1a4a2e,#2ecc71); height:300px; }
+    .gallery-placeholder.p3 { background:linear-gradient(135deg,#4a1a1a,#e74c3c); }
+    .gallery-placeholder.p4 { background:linear-gradient(135deg,#3d1a4a,#9b59b6); height:280px; }
+    .gallery-placeholder.p5 { background:linear-gradient(135deg,#4a3d1a,#f39c12); }
+    .gallery-placeholder.p6 { background:linear-gradient(135deg,#1a3d4a,#1abc9c); height:260px; }
+  </style>
+</head>
+<body>
+
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo"><div class="logo-icon">🎓</div><div class="logo-text">Evergreen <span>Academy</span></div></a>
+    <div class="nav-links" id="nav-links">
+      <a href="index.html">Home</a><a href="about.html">About</a><a href="admissions.html">Admissions</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a>
+      <a href="admissions.html" class="btn btn-primary nav-cta">Apply Now</a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div class="page-hero">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Home</a> / <span>Gallery</span></div>
+    <h1>Campus Life Gallery</h1>
+    <p>Moments of joy, learning, and achievement from our vibrant campus</p>
+  </div>
+</div>
+
+<section class="section" style="background:var(--light);">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-tag">Our World</div>
+      <h2 class="section-title">Life at <span>Evergreen</span></h2>
+      <p class="section-sub">Every corner of our campus tells a story of curiosity, teamwork, and growth.</p>
+      <div class="filter-bar">
+        <button class="filter-btn active" id="btn-all">All</button>
+        <button class="filter-btn" id="btn-academics">Academics</button>
+        <button class="filter-btn" id="btn-sports">Sports</button>
+        <button class="filter-btn" id="btn-events">Events</button>
+        <button class="filter-btn" id="btn-campus">Campus</button>
+      </div>
+    </div>
+
+    <div class="gallery-masonry reveal" id="gallery-grid" style="margin-top:36px;">
+      <!-- Real images -->
+      <div class="gallery-item" data-cat="academics">
+        <img src="../imgs/gallery1.png" alt="Science Laboratory" />
+        <div class="gallery-overlay"><span>🔬</span></div>
+      </div>
+      <div class="gallery-item" data-cat="sports">
+        <img src="../imgs/gallery2.png" alt="Sports Day" />
+        <div class="gallery-overlay"><span>⚽</span></div>
+      </div>
+      <!-- Illustrated placeholders -->
+      <div class="gallery-item" data-cat="events">
+        <div class="gallery-placeholder p1">🎭</div>
+        <div class="gallery-overlay"><span>🎭</span></div>
+      </div>
+      <div class="gallery-item" data-cat="campus">
+        <div class="gallery-placeholder p2">🌿</div>
+        <div class="gallery-overlay"><span>🌿</span></div>
+      </div>
+      <div class="gallery-item" data-cat="academics">
+        <div class="gallery-placeholder p3">📚</div>
+        <div class="gallery-overlay"><span>📚</span></div>
+      </div>
+      <div class="gallery-item" data-cat="events">
+        <div class="gallery-placeholder p4">🎵</div>
+        <div class="gallery-overlay"><span>🎵</span></div>
+      </div>
+      <div class="gallery-item" data-cat="sports">
+        <div class="gallery-placeholder p5">🏆</div>
+        <div class="gallery-overlay"><span>🏆</span></div>
+      </div>
+      <div class="gallery-item" data-cat="campus">
+        <div class="gallery-placeholder p6">🏫</div>
+        <div class="gallery-overlay"><span>🏫</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-banner">
+  <div class="container">
+    <h2>Want to Experience It First-Hand?</h2>
+    <p>Schedule a campus tour and see why Evergreen is the right choice for your child.</p>
+    <a href="contact.html" class="btn btn-navy">Book a Campus Tour <i class="fas fa-arrow-right"></i></a>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand"><div class="nav-logo"><div class="logo-icon">🎓</div><div class="logo-text">Evergreen <span>Academy</span></div></div><p>Nurturing minds, building character, and inspiring excellence since 1998.</p><div class="social-links"><a href="#" class="social-btn"><i class="fab fa-facebook-f"></i></a><a href="#" class="social-btn"><i class="fab fa-instagram"></i></a><a href="#" class="social-btn"><i class="fab fa-twitter"></i></a><a href="#" class="social-btn"><i class="fab fa-youtube"></i></a></div></div>
+      <div class="footer-col"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="admissions.html">Admissions</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="footer-col"><h4>Academics</h4><ul><li><a href="#">Pre-Primary</a></li><li><a href="#">Primary School</a></li><li><a href="#">Middle School</a></li><li><a href="#">Senior Secondary</a></li></ul></div>
+      <div class="footer-col"><h4>Contact</h4><ul><li><a href="#"><i class="fas fa-map-marker-alt" style="color:var(--gold);margin-right:6px;"></i>123 Campus Road, City</a></li><li><a href="tel:+911234567890"><i class="fas fa-phone" style="color:var(--gold);margin-right:6px;"></i>+91 12345 67890</a></li><li><a href="mailto:info@evergreen.edu"><i class="fas fa-envelope" style="color:var(--gold);margin-right:6px;"></i>info@evergreen.edu</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>© 2026 Evergreen Academy. All rights reserved.</p><p>Designed with ❤ for excellence in education</p></div>
+  </div>
+</footer>
+<script src="../Javascript/main.js"></script>
+<script>
+  // Gallery filter
+  const filterBtns = document.querySelectorAll('.filter-btn');
+  const items = document.querySelectorAll('.gallery-item');
+  filterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      filterBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const cat = btn.id.replace('btn-', '');
+      items.forEach(item => {
+        item.style.display = (cat === 'all' || item.dataset.cat === cat) ? 'block' : 'none';
+      });
+    });
+  });
+</script>
+</body>
+</html>

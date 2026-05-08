@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us – Evergreen Academy</title>
+  <meta name="description" content="Get in touch with Evergreen Academy for admissions, enquiries, campus tours, and more." />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    .map-section { background: var(--navy); padding: 0; }
+    .map-wrapper { width:100%; height: 380px; filter: grayscale(20%) contrast(1.1); }
+    .map-wrapper iframe { width:100%; height:100%; border:none; }
+    .faq-list { display:flex; flex-direction:column; gap:12px; margin-top:40px; }
+    .faq-item { background:var(--white); border:1px solid rgba(10,22,40,0.1); border-radius:12px; overflow:hidden; }
+    .faq-q { display:flex; justify-content:space-between; align-items:center; padding:18px 22px; cursor:pointer; font-weight:600; font-size:0.95rem; transition:var(--trans); }
+    .faq-q:hover { background:rgba(10,22,40,0.03); }
+    .faq-q .faq-arrow { transition:transform var(--trans); font-size:0.85rem; color:var(--gray); }
+    .faq-item.open .faq-arrow { transform:rotate(180deg); }
+    .faq-a { max-height:0; overflow:hidden; transition:max-height 0.4s ease; }
+    .faq-item.open .faq-a { max-height:200px; }
+    .faq-a p { padding:0 22px 18px; color:var(--gray); font-size:0.9rem; line-height:1.7; }
+  </style>
+</head>
+<body>
+
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo"><div class="logo-icon">🎓</div><div class="logo-text">Evergreen <span>Academy</span></div></a>
+    <div class="nav-links" id="nav-links">
+      <a href="index.html">Home</a><a href="about.html">About</a><a href="admissions.html">Admissions</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a>
+      <a href="admissions.html" class="btn btn-primary nav-cta">Apply Now</a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div class="page-hero">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Home</a> / <span>Contact</span></div>
+    <h1>Get In Touch</h1>
+    <p>We'd love to hear from you. Our team is ready to help.</p>
+  </div>
+</div>
+
+<!-- Contact Section -->
+<section class="section" style="background:var(--light);">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <div class="section-tag">Reach Us</div>
+        <h2 class="section-title">Let's <span>Connect</span></h2>
+        <p class="section-sub">Whether you have a question about admissions, academics, or campus life, we're here to help.</p>
+        <div class="info-item">
+          <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <div><h4>Campus Address</h4><p>123 Campus Road, Knowledge Park,<br>Hyderabad, Telangana – 500081</p></div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon"><i class="fas fa-phone-alt"></i></div>
+          <div><h4>Phone Numbers</h4><p>Main: +91 12345 67890<br>Admissions: +91 98765 43210</p></div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon"><i class="fas fa-envelope"></i></div>
+          <div><h4>Email</h4><p>info@evergreenacademy.edu<br>admissions@evergreenacademy.edu</p></div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon"><i class="fas fa-clock"></i></div>
+          <div><h4>Office Hours</h4><p>Monday – Friday: 8:00 AM – 5:00 PM<br>Saturday: 9:00 AM – 1:00 PM</p></div>
+        </div>
+      </div>
+      <div class="contact-form reveal">
+        <h3 style="font-size:1.3rem;font-weight:700;margin-bottom:6px;">Send Us a Message</h3>
+        <p style="color:var(--gray);font-size:0.88rem;margin-bottom:28px;">We'll get back to you within 24 hours.</p>
+        <form id="contact-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="parent-name">Parent Name *</label>
+              <input type="text" id="parent-name" placeholder="e.g. Ravi Sharma" required />
+            </div>
+            <div class="form-group">
+              <label for="student-name">Student Name *</label>
+              <input type="text" id="student-name" placeholder="e.g. Arjun Sharma" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" placeholder="your@email.com" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number *</label>
+              <input type="tel" id="phone" placeholder="+91 00000 00000" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="grade">Applying for Grade</label>
+            <select id="grade">
+              <option value="">Select Grade</option>
+              <option>Nursery</option><option>LKG</option><option>UKG</option>
+              <option>Grade 1</option><option>Grade 2</option><option>Grade 3</option>
+              <option>Grade 4</option><option>Grade 5</option><option>Grade 6</option>
+              <option>Grade 7</option><option>Grade 8</option><option>Grade 9</option>
+              <option>Grade 10</option><option>Grade 11</option><option>Grade 12</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <select id="subject">
+              <option>Admissions Enquiry</option>
+              <option>Campus Tour Request</option>
+              <option>Fee Enquiry</option>
+              <option>Academic Query</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Your Message *</label>
+            <textarea id="message" placeholder="Tell us how we can help..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;font-size:1rem;">Send Message <i class="fas fa-paper-plane"></i></button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Map -->
+<div class="map-section">
+  <div class="map-wrapper">
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3806.3303591054706!2d78.4867!3d17.385!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTfCsDIzJzA2LjAiTiA3OMKwMjknMTIuMiJF!5e0!3m2!1sen!2sin!4v1620000000000!5m2!1sen!2sin"
+      title="Evergreen Academy Location"
+      allowfullscreen=""
+      loading="lazy">
+    </iframe>
+  </div>
+</div>
+
+<!-- FAQ -->
+<section class="section" style="background:var(--light);">
+  <div class="container">
+    <div class="reveal" style="text-align:center;">
+      <div class="section-tag">FAQ</div>
+      <h2 class="section-title">Frequently Asked <span>Questions</span></h2>
+    </div>
+    <div class="faq-list reveal">
+      <div class="faq-item">
+        <div class="faq-q">What is the age criterion for Nursery admission? <span class="faq-arrow"><i class="fas fa-chevron-down"></i></span></div>
+        <div class="faq-a"><p>Children must be between 2.5 to 3.5 years of age as of June 1st of the academic year to be eligible for Nursery admission.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Is a sibling discount available? <span class="faq-arrow"><i class="fas fa-chevron-down"></i></span></div>
+        <div class="faq-a"><p>Yes, we offer a 10% discount on annual tuition fees for the second child and onwards from the same family. Contact our admissions office for details.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Do you provide transport facilities? <span class="faq-arrow"><i class="fas fa-chevron-down"></i></span></div>
+        <div class="faq-a"><p>Yes, we have a fleet of GPS-tracked school buses covering major residential areas within the city. Transport fees are separate from tuition.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Are scholarships available for meritorious students? <span class="faq-arrow"><i class="fas fa-chevron-down"></i></span></div>
+        <div class="faq-a"><p>Absolutely. We offer merit-based scholarships of up to 50% fee waiver for students who excel in the entrance assessment. We also have need-based financial assistance programmes.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Can I schedule a campus visit before applying? <span class="faq-arrow"><i class="fas fa-chevron-down"></i></span></div>
+        <div class="faq-a"><p>We encourage it! Campus tours are conducted every Saturday between 9 AM and 12 PM. You can book a tour through this contact form or by calling our admissions office.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-banner">
+  <div class="container">
+    <h2>Still Have Questions?</h2>
+    <p>Our admissions team is happy to help. Call us or drop by during office hours.</p>
+    <a href="tel:+911234567890" class="btn btn-navy"><i class="fas fa-phone-alt"></i> Call Us Now</a>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand"><div class="nav-logo"><div class="logo-icon">🎓</div><div class="logo-text">Evergreen <span>Academy</span></div></div><p>Nurturing minds, building character, and inspiring excellence since 1998.</p><div class="social-links"><a href="#" class="social-btn"><i class="fab fa-facebook-f"></i></a><a href="#" class="social-btn"><i class="fab fa-instagram"></i></a><a href="#" class="social-btn"><i class="fab fa-twitter"></i></a><a href="#" class="social-btn"><i class="fab fa-youtube"></i></a></div></div>
+      <div class="footer-col"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="admissions.html">Admissions</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="footer-col"><h4>Academics</h4><ul><li><a href="#">Pre-Primary</a></li><li><a href="#">Primary School</a></li><li><a href="#">Middle School</a></li><li><a href="#">Senior Secondary</a></li></ul></div>
+      <div class="footer-col"><h4>Contact</h4><ul><li><a href="#"><i class="fas fa-map-marker-alt" style="color:var(--gold);margin-right:6px;"></i>123 Campus Road, City</a></li><li><a href="tel:+911234567890"><i class="fas fa-phone" style="color:var(--gold);margin-right:6px;"></i>+91 12345 67890</a></li><li><a href="mailto:info@evergreen.edu"><i class="fas fa-envelope" style="color:var(--gold);margin-right:6px;"></i>info@evergreen.edu</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>© 2026 Evergreen Academy. All rights reserved.</p><p>Designed with ❤ for excellence in education</p></div>
+  </div>
+</footer>
+
+<script src="../Javascript/main.js"></script>
+<script>
+  // FAQ accordion
+  document.querySelectorAll('.faq-q').forEach(q => {
+    q.addEventListener('click', () => {
+      const item = q.parentElement;
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+      if (!isOpen) item.classList.add('open');
+    });
+  });
+</script>
+</body>
+</html>
